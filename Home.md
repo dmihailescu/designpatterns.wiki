@@ -1,5 +1,5 @@
 <div class="wikidoc">
-<p><strong>Visual Studio add-in that generates code based on OO design patterns</strong><br>
+<p><strong>Visual Studio add-in/extension that generates code based on OO design patterns</strong><br>
 <br>
 This is a Visual Studio add-in/extension (for VS 2015 and 2017) that indexes some commonly known OO patterns, presents them in easy to search user interface and inserts the code into your working project.<br>
 It provides you with parameters to further customize the patterns and<br>
